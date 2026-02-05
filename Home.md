@@ -83,3 +83,6 @@ docker exec -it elasticsearch /usr/share/elasticsearch/bin/elasticsearch-create-
 
 ### Copie esse token para a área de transferência e cole na caixa de diálogo aberta no navegador ao tentar acessar o Kibana.
 
+<img width="444" height="333" alt="Captura de tela_2026-02-05_13-03-12" src="https://github.com/user-attachments/assets/66c0c71f-f774-482d-ad9a-0622fe156bc2" />
+
+
